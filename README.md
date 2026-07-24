@@ -33,4 +33,4 @@ I'm a **Database Technology** student at Mackenzie University and a **Commercial
 
 * **[Smart Finance AI](https://github.com/No-Country-simulation/smart-finance-ai-g9-team-11i)** *(In Progress)*: AI-powered financial solution built as a Data Scientist during the Oracle Next Education Hackathon, focusing on NLP and Machine Learning.
 * **[TelecomX](https://github.com/vitorbsilvadev1/previsao-de-churn-telecomX)**: Predictive Machine Learning model designed to classify and forecast customer churn.
-* **[Rivalix](https://linktr.ee/rivalix.oficial)**: Web platform connecting the esports ecosystem (Backend in Node.js & Scrum Master — Top 3 at PROA).
+* **[Rivalix](https://linktr.ee/rivalix.oficial)**: Web platform connecting the esports ecosystem (Backend in Java & Scrum Master).
