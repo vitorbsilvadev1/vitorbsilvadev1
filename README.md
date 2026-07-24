@@ -8,7 +8,7 @@ I'm a **Database Technology** student at Mackenzie University and a **Commercial
 * **Current Projects:** Developing **Smart Finance AI** as a Data Scientist (focusing on NLP) for the Oracle Next Education Hackathon.
 * **Growing in:** Machine Learning Algorithms, Data Pipelines (ETL), and LLM/AI Integration.
 * **Academic Focus:** Statistical and analytical foundation tailored for **Data Science**.
-* **Fun Fact:** Former esports competitor, applying competitive mindset and process analysis to technical projects.
+* **Fun Fact:** Former esports competitor, applying competitive mindset to technical projects.
 
 ---
 
